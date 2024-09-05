@@ -1,5 +1,7 @@
 MedMyst
+
 CS3230 Project
+
 by Thomas Lamont and Dillon Emmons
 
 This project models a Health Care system.
